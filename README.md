@@ -7,6 +7,11 @@ An anonymous portfolio and writing site. Warm paper, one vertical line, no track
 - **Features:** case studies, dated essays, guestbook with moderation, private contact form, per-page view counts, password-protected admin.
 - **URL:** https://budaovoid.is-a.dev · https://budaovoid.pages.dev
 
+## Start here
+
+- **`HANDOFF.md`** — the complete project handoff for the next AI: paths, Cloudflare/D1 IDs, content model, design rules, history, known issues, and the first-15-minutes checklist.
+- **`CLAUDE.md`** — the short non-negotiable rules for Claude Code in this repo.
+
 ## Local development
 
 ```bash
